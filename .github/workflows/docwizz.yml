@@ -10,5 +10,5 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with: { fetch-depth: 0 }   # check --since needs the base commit
-      - uses: mycaravam-crypto/docwizz@7eebb7d83a270d35e392378cbea12ec04c154a6f # v0.7.130
+      - uses: mycaravam-crypto/docwizz@433b3d56ea6d9e9e20a187fc46dece52c462b0f9 # v0.7.146
         with: { path: ., fail: 'true' }   # fails on problems the PR introduces
